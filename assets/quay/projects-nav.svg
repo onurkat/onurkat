@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="46" viewBox="0 0 100 46">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .divider { color: #c3ad8a }
+      .edge { stroke: #0d1117 }
+      .letters { stroke: #ff743d; stroke-width: 4.75 }
+    }
+  </style>
+  <g class="divider" color="#927957" transform="translate(98 22.6)" fill="currentColor"><path d="M0 -5 2.2 0 0 5 -2.2 0Z"/><path d="M0 -7V-10 M0 7V10" stroke="currentColor" stroke-width=".6"/></g>
+  <g transform="translate(1.00 15.45) scale(0.42059) translate(2 1)" fill="none" stroke-miterlimit="2.1">
+    <defs>
+      <g id="label">
+        <path transform="translate(0 0)" d="M2.5 31.5V3H13L17.5 7.5V14L13 18.5H3"/>
+        <path transform="translate(25 0)" d="M2.5 31.5V3H13L17.5 7.5V13.5L13 18H3M11 18 19 31"/>
+        <path transform="translate(51 0)" d="M8 3H14L19.5 8.5V23.5L14 29H8L2.5 23.5V8.5Z"/>
+        <path transform="translate(78 0)" d="M14.5 .5V24L10 29H5L1.5 25V21"/>
+        <path transform="translate(100 0)" d="M18 3H2.5V29H18M3 16H15"/>
+        <path transform="translate(123 0)" d="M18.5 10V8L14 3H7L2.5 8V24L7 29H14L18.5 24V22"/>
+        <path transform="translate(148 0)" d="M0 3H21M10.5 3V31.5"/>
+        <path transform="translate(174 0)" d="M17.5 9V7L13.5 3H6.5L2.5 7V11L6 14L14.5 17.5L17.5 21V25L13.5 29H6.5L2.5 25V22.5"/>
+      </g>
+    </defs>
+    <use href="#label" class="edge" stroke="#fff" stroke-width="9.5"/>
+    <use href="#label" class="letters" stroke="#b33707" stroke-width="5.05"/>
+  </g>
+</svg>

@@ -17,19 +17,19 @@
     src="./assets/quay/ondevtools.webp" width="26%" align="top" alt="onDevTools. Format JSON, test APIs and compare responses in your browser."></picture></a></div>
 <details>
 <summary align="right" aria-label="Projects"><picture><source
-    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/projects-compact.webp" width="25%"><source
+    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/projects-nav.svg" width="25%"><source
     media="all" srcset="./assets/quay/projects.webp" width="100%" height="0"><img
     src="./assets/quay/projects.webp" width="0%" align="top" alt="Projects"></picture><picture><source
     media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/projects.webp" width="0%"><img
     src="./assets/quay/projects.webp" width="30%" align="absmiddle" alt="Project links"></picture><a
   href="https://www.onurkat.com/profile/#experience"><picture><source
-    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/work-compact.webp" width="20%"><img
+    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/work-nav.svg" width="20%"><img
     src="./assets/quay/work.webp" width="20%" align="absmiddle" alt="Work"></picture></a><a
   href="https://www.okteknoloji.com/#services"><picture><source
-    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/services-compact.webp" width="29%"><img
+    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/services-nav.svg" width="29%"><img
     src="./assets/quay/services.webp" width="29%" align="absmiddle" alt="Services"></picture></a><a
   href="mailto:onur@okteknoloji.com"><picture><source
-    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/email-compact.webp" width="21%"><img
+    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/email-nav.svg" width="21%"><img
     src="./assets/quay/email.webp" width="21%" align="absmiddle" alt="Email"></picture></a></summary>
 <div><a
   href="https://reclazz.com/"><picture><source
