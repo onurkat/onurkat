@@ -1,14 +1,30 @@
 <p>
   <a href="https://www.onurkat.com/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/istanbul-night.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/istanbul-day.svg">
-    <img src="./assets/istanbul-day.svg" width="100%" alt="Onur Kat. Java, SAP Commerce and DevOps. View my work at onurkat.com.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/canal-night.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/canal-day.svg">
+    <img src="./assets/canal-day.svg" width="100%" alt="Onur Kat. Java, SAP Commerce and DevOps. View my work at onurkat.com.">
   </picture></a>
 </p>
 
-I’m a **senior Java engineer based in Istanbul**. I design backends and lead DevOps for SAP Commerce Cloud projects. I created and maintain [Reclazz](https://github.com/onurkat/reclazz), an open-source Java agent.
+<p align="center"><strong>Senior Java engineer</strong> and&nbsp;creator&nbsp;of&nbsp;Reclazz.</p>
 
-[Bio](https://www.onurkat.com/profile/) · [SAP badge](https://www.credly.com/badges/2dcab3a7-5104-4d07-82c1-d65539701e1a) · [Consulting](https://www.okteknoloji.com/) · [Email](mailto:onur@okteknoloji.com)
+<p><a
+  href="https://www.onurkat.com/profile/"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="./assets/link-about-dark.svg"><source
+    media="(prefers-color-scheme: light)" srcset="./assets/link-about.svg"><img
+    src="./assets/link-about.svg" width="25%" height="56" alt="About me"></picture></a><a
+  href="https://www.credly.com/badges/2dcab3a7-5104-4d07-82c1-d65539701e1a"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="./assets/link-certification-dark.svg"><source
+    media="(prefers-color-scheme: light)" srcset="./assets/link-certification.svg"><img
+    src="./assets/link-certification.svg" width="25%" height="56" alt="SAP certification on Credly"></picture></a><a
+  href="https://www.okteknoloji.com/"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="./assets/link-consulting-dark.svg"><source
+    media="(prefers-color-scheme: light)" srcset="./assets/link-consulting.svg"><img
+    src="./assets/link-consulting.svg" width="25%" height="56" alt="Consulting at OK Teknoloji"></picture></a><a
+  href="mailto:onur@okteknoloji.com"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><source
+    media="(prefers-color-scheme: light)" srcset="./assets/link-email.svg"><img
+    src="./assets/link-email.svg" width="25%" height="56" alt="Email me at onur@okteknoloji.com"></picture></a></p>
 
 <p>
   <a href="https://reclazz.com/"><picture>
