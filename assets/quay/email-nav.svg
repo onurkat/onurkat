@@ -1,10 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="84" height="46" viewBox="0 0 84 46">
-  <style>
-    @media (prefers-color-scheme: dark) {
-      .edge { stroke: #0d1117 }
-      .letters { stroke: #f9f2e7; stroke-width: 4.75 }
-    }
-  </style>
   <g transform="translate(15.15 15.70) scale(0.40588) translate(2 1)" fill="none" stroke-miterlimit="2.1">
     <defs>
       <g id="label">
@@ -15,7 +9,7 @@
         <path transform="translate(99 0)" d="M2.5 .5V29H17"/>
       </g>
     </defs>
-    <use href="#label" class="edge" stroke="#fff" stroke-width="9.5"/>
-    <use href="#label" class="letters" stroke="#2d2922" stroke-width="5.05"/>
+    <use href="#label" stroke="#fff" stroke-width="9.5"/>
+    <use href="#label" stroke="#2d2922" stroke-width="5.05"/>
   </g>
 </svg>
