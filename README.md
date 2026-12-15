@@ -53,4 +53,5 @@
     media="(prefers-color-scheme: dark)" srcset="./assets/link-consulting-dark.svg"><source
     media="(prefers-color-scheme: light)" srcset="./assets/link-consulting.svg"><img
     src="./assets/link-consulting.svg" width="21%" align="top" alt="Consulting at OK Teknoloji"></picture></a></sup></div>
+<p></p>
 </sub></div>
