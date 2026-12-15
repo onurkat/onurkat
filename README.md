@@ -1,8 +1,8 @@
-<details>
-<summary align="right"><picture><source
+<div align="center"><sub>
+<div align="right"><sup><picture><source
     media="(prefers-color-scheme: dark)" srcset="./assets/canal-night.svg"><source
     media="(prefers-color-scheme: light)" srcset="./assets/canal-day.svg"><img
-    src="./assets/canal-day.svg" width="93%" align="absmiddle" alt="Onur Kat. Senior Java engineer and creator of Reclazz."></picture><br><picture><source
+    src="./assets/canal-day.svg" width="93%" align="top" alt="Onur Kat. Senior Java engineer and creator of Reclazz."></picture><br><picture><source
     media="(prefers-color-scheme: dark)" srcset="./assets/houses-dark.svg"><source
     media="(prefers-color-scheme: light)" srcset="./assets/houses.svg"><img
     src="./assets/houses.svg" width="100%" align="top" alt=""></picture><br><a
@@ -31,7 +31,9 @@
     src="./assets/shore.svg" width="50%" align="top" alt=""></picture><picture><source
     media="(prefers-color-scheme: dark)" srcset="./assets/canal-edge-dark.svg"><source
     media="(prefers-color-scheme: light)" srcset="./assets/canal-edge.svg"><img
-    src="./assets/canal-edge.svg" width="50%" align="top" alt=""></picture><br><a
+    src="./assets/canal-edge.svg" width="50%" align="top" alt=""></picture></sup></div>
+<details>
+<summary align="center" aria-label="Project links"><div><sup><a
   href="https://www.onurkat.com/profile/"><picture><source
     media="(prefers-color-scheme: dark)" srcset="./assets/link-about-dark.svg"><source
     media="(prefers-color-scheme: light)" srcset="./assets/link-about.svg"><img
@@ -50,7 +52,8 @@
   href="https://www.okteknoloji.com/"><picture><source
     media="(prefers-color-scheme: dark)" srcset="./assets/link-consulting-dark.svg"><source
     media="(prefers-color-scheme: light)" srcset="./assets/link-consulting.svg"><img
-    src="./assets/link-consulting.svg" width="21%" align="top" alt="Consulting at OK Teknoloji"></picture></a></summary><picture><source
+    src="./assets/link-consulting.svg" width="21%" align="top" alt="Consulting at OK Teknoloji"></picture></a></sup></div></summary>
+<div><sup><picture><source
     media="(prefers-color-scheme: dark)" srcset="./assets/tickets/reclazz-dark.svg"><source
     media="(prefers-color-scheme: light)" srcset="./assets/tickets/reclazz.svg"><img
     src="./assets/tickets/reclazz.svg" width="100%" align="top" alt="Reclazz"></picture><br><a
@@ -134,4 +137,6 @@
   href="https://addons.mozilla.org/firefox/addon/inkmark/"><picture><source
     media="(prefers-color-scheme: dark)" srcset="./assets/tickets/inkmark-firefox-dark.svg"><source
     media="(prefers-color-scheme: light)" srcset="./assets/tickets/inkmark-firefox.svg"><img
-    src="./assets/tickets/inkmark-firefox.svg" width="30%" align="top" alt="Inkmark Firefox"></picture></a></details>
+    src="./assets/tickets/inkmark-firefox.svg" width="30%" align="top" alt="Inkmark Firefox"></picture></a></sup></div>
+</details>
+</sub></div>
