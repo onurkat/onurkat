@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="80" role="img" aria-label="Inkmark. Sign, redact and compare PDFs without uploading them.">
+  <title>Inkmark</title>
+  <style>
+    text { font: 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #d2d2c9 }
+    .compact { display: none }
+    @media (max-width: 640px) {
+      .full { display: none }
+      .compact { display: inline }
+      text { font-size: 14px }
+    }
+    @media (max-width: 370px) {
+      .info { transform: translateX(-10px) }
+      .symbol { transform: translateX(-6px) }
+      text { font-size: 13px }
+    }
+    @media (max-width: 300px) {
+      .arrow { display: none }
+      .symbol { transform: translate(-4px, 8px) scale(.8) }
+      .info { transform: translateX(-21px) }
+    }
+    @media (max-width: 237px) {
+      .symbol { display: none }
+      .info { transform: translateX(-78px) }
+    }
+  </style>
+  <rect width="100%" height="1" fill="#41423c"/>
+  <g class="symbol">
+    <circle cx="40" cy="40" r="23" fill="#f7f6f0"/>
+    <g transform="translate(17 17) scale(0.359375)">
+      <path d="M30 88 43 61 78 26 102 50 67 85 39 98Z" fill="#191a18"/>
+      <path d="m43 61 24 24M78 26l24 24M30 103h68" fill="none" stroke="#f7f6f0" stroke-width="7" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="info">
+    <path fill="#f7f6f0" transform="translate(81 35)" d="M1.42 0V-14.7H4.09V0ZM6.15 0V-10.4H8.66V-9H9.03Q9.29 -9.56 9.99 -10.07Q10.7 -10.57 12.12 -10.57Q13.33 -10.57 14.24 -10.02Q15.16 -9.47 15.67 -8.5Q16.17 -7.53 16.17 -6.22V0H13.62V-6.01Q13.62 -7.23 13.03 -7.82Q12.43 -8.42 11.34 -8.42Q10.1 -8.42 9.4 -7.6Q8.7 -6.77 8.7 -5.28V0ZM18.23 0V-14.7H20.78V-6.52H21.15L24.72 -10.4H28.05L23.15 -5.37L28.22 0H24.93L21.15 -4.17H20.78V0ZM29.17 0V-10.4H31.68V-9.25H32.05Q32.32 -9.78 32.96 -10.18Q33.59 -10.57 34.64 -10.57Q35.76 -10.57 36.44 -10.13Q37.12 -9.69 37.47 -8.99H37.84Q38.2 -9.67 38.86 -10.12Q39.51 -10.57 40.72 -10.57Q41.69 -10.57 42.48 -10.16Q43.27 -9.75 43.74 -8.93Q44.21 -8.1 44.21 -6.86V0H41.66V-6.67Q41.66 -7.55 41.2 -8Q40.75 -8.44 39.92 -8.44Q39 -8.44 38.48 -7.85Q37.96 -7.26 37.96 -6.16V0H35.41V-6.67Q35.41 -7.55 34.96 -8Q34.5 -8.44 33.68 -8.44Q32.75 -8.44 32.23 -7.85Q31.72 -7.26 31.72 -6.16V0ZM49.49 0.29Q48.38 0.29 47.5 -0.09Q46.62 -0.48 46.11 -1.22Q45.59 -1.97 45.59 -3.03Q45.59 -4.1 46.11 -4.82Q46.62 -5.54 47.53 -5.91Q48.44 -6.27 49.61 -6.27H52.52V-6.88Q52.52 -7.65 52.04 -8.14Q51.56 -8.62 50.53 -8.62Q49.52 -8.62 49.01 -8.16Q48.51 -7.69 48.35 -6.95L46 -7.74Q46.26 -8.54 46.81 -9.21Q47.37 -9.87 48.3 -10.28Q49.23 -10.7 50.57 -10.7Q52.62 -10.7 53.81 -9.67Q54.99 -8.64 54.99 -6.7V-2.74Q54.99 -2.11 55.58 -2.11H56.43V0H54.7Q53.93 0 53.43 -0.38Q52.94 -0.76 52.94 -1.39V-1.42H52.55Q52.46 -1.15 52.15 -0.74Q51.85 -0.33 51.21 -0.02Q50.58 0.29 49.49 0.29ZM49.93 -1.78Q51.08 -1.78 51.8 -2.42Q52.52 -3.07 52.52 -4.15V-4.36H49.78Q49.02 -4.36 48.58 -4.04Q48.14 -3.71 48.14 -3.11Q48.14 -2.52 48.6 -2.15Q49.06 -1.78 49.93 -1.78ZM57.55 0V-10.4H60.05V-9.22H60.42Q60.66 -9.85 61.2 -10.15Q61.74 -10.44 62.47 -10.44H63.73V-8.17H62.42Q61.4 -8.17 60.75 -7.63Q60.1 -7.09 60.1 -5.95V0ZM64.97 0V-14.7H67.52V-6.52H67.89L71.46 -10.4H74.79L69.9 -5.37L74.96 0H71.67L67.89 -4.17H67.52V0Z"/>
+    <text x="81" y="58" class="full">Sign, redact and compare PDFs without uploading them.</text>
+    <text x="81" y="58" class="compact">Sign and redact PDFs</text>
+  </g>
+  <svg class="arrow" x="100%" overflow="visible">
+    <path transform="translate(-33 46)" fill="#ff501b" d="M2.91 0.29 0.98 -1.64 8.42 -9.06 9.35 -9.74 9.18 -10.13 8.06 -9.85H3.91V-12.35H12.27L13.67 -10.95V-2.6H11.12V-6.79L11.39 -7.91L11.01 -8.08L10.33 -7.15Z"/>
+  </svg>
+</svg>
