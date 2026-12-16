@@ -15,20 +15,24 @@
   href="https://www.ondevtools.com/en"><picture><source
     media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/ondevtools-compact.webp" width="26%"><img
     src="./assets/quay/ondevtools.webp" width="26%" align="top" alt="onDevTools. Format JSON, test APIs and compare responses in your browser."></picture></a></sup></div>
-<div align="right"><sup><a
-  href="#user-content-project-directory"><picture><source
-    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/projects-sign.webp" width="30%"><img
-    src="./assets/quay/projects.webp" width="30%" align="top" alt="Projects"></picture></a><a
+<details>
+<summary align="left" aria-label="Projects"><picture><source
+    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/projects.webp" width="0%"><img
+    src="./assets/quay/projects.webp" width="97%" height="0" align="top" alt=""></picture><sup><picture><source
+    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/projects-sign.webp" width="28.2%"><img
+    src="./assets/quay/projects.webp" width="30%" align="top" alt="Projects"></picture><a
   href="https://www.onurkat.com/profile/#experience"><picture><source
-    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/work-compact.webp" width="20%"><img
+    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/work-compact.webp" width="18.8%"><img
     src="./assets/quay/work.webp" width="20%" align="top" alt="Work"></picture></a><a
   href="https://www.okteknoloji.com/#services"><picture><source
-    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/services-compact.webp" width="29%"><img
+    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/services-compact.webp" width="27.26%"><img
     src="./assets/quay/services.webp" width="29%" align="top" alt="Services"></picture></a><a
   href="mailto:onur@okteknoloji.com"><picture><source
-    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/email-compact.webp" width="21%"><img
-    src="./assets/quay/email.webp" width="21%" align="top" alt="Email"></picture></a></sup></div>
-<div id="project-directory"><sup><a
+    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/email-compact.webp" width="19.74%"><img
+    src="./assets/quay/email.webp" width="21%" align="top" alt="Email"></picture></a><picture><source
+    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/projects.webp" width="0%" height="26"><img
+    src="./assets/quay/projects.webp" width="0%" height="0" align="absmiddle" alt=""></picture></sup></summary>
+<div><sup><a
   href="https://reclazz.com/"><picture><source
     media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/reclazz-entry-1-compact.webp" width="100%"><img
     src="./assets/quay/reclazz-entry-1.webp" width="52%" align="top" alt="Reclazz. Reload Java code and Spring beans without restarting the JVM."></picture></a><a
@@ -113,6 +117,7 @@
   href="https://www.ondevtools.com/en/rest-api-client"><picture><source
     media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/ondevtools-rest-client-compact.webp" width="52%"><img
     src="./assets/quay/ondevtools-rest-client.webp" width="27%" align="top" alt="onDevTools REST client"></picture></a></sup></div>
+</details>
 </sub></div>
 
 <!-- GitHub, Chrome, Edge, Firefox Browser and Windows icons from Font Awesome Free 7.0.0 by Fonticons, Inc. https://fontawesome.com/ (CC BY 4.0 https://creativecommons.org/licenses/by/4.0/). Recolored and rasterized. -->
