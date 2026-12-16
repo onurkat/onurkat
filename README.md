@@ -31,10 +31,10 @@
   href="https://www.onurkat.com/inkmark/"><picture><source
     media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/facade/inkmark-compact.webp" width="16%"><img
     src="./assets/quay/facade/inkmark.webp" width="20%" align="absmiddle" alt="Inkmark. Sign, redact and compare PDFs without uploading them."></picture></a><picture><source
-    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/facade/post-3-compact.webp" width="7%"><img
+    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/facade/post-3-compact.webp" width="8%"><img
     src="./assets/quay/facade/post-3.webp" width="4%" align="absmiddle" alt=""></picture><a
   href="https://www.ondevtools.com/en"><picture><source
-    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/facade/ondevtools-compact.webp" width="19%"><img
+    media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/facade/ondevtools-compact.webp" width="18%"><img
     src="./assets/quay/facade/ondevtools.webp" width="21%" align="absmiddle" alt="onDevTools. Format JSON, test APIs and compare responses in your browser."></picture></a><picture><source
     media="(max-width: 720px), (pointer: coarse)" srcset="./assets/quay/facade/east-compact.webp" width="4%"><img
     src="./assets/quay/facade/east.webp" width="3%" align="absmiddle" alt=""></picture><br><picture><source
